@@ -1,0 +1,6 @@
+pypdf2
+python-docx
+streamlit
+ollama
+openai
+python-dotenv
